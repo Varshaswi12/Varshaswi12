@@ -43,14 +43,6 @@
 
 ---
 
-<h3 align="center">Frameworks & Backend</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,express"/>
-</p>
-
----
-
 <h3 align="center">Databases & Vector Search</h3>
 
 <p align="center">
@@ -76,17 +68,4 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
-</p>
-
----
-
-<h3 align="center">Connect With Me</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:bheemvamshivarshaswi@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
 </p>
